@@ -66,7 +66,7 @@ FROM registry.access.redhat.com/ubi9:9.9-1795197514@sha256:6636b79fba9e504436036
 ARG VERSION=""
 LABEL version="${VERSION}"
 
-RUN dnf -y install openssh-clients jq skopeo python3-pyyaml git go-toolset rsync && \
+RUN dnf -y --refresh install openssh-clients jq skopeo python3-pyyaml git go-toolset rsync && \
     dnf clean all && \
     dnf -y autoremove && \
     rm -rf /var/cache/dnf
