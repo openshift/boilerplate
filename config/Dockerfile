@@ -1,5 +1,5 @@
 FROM quay.io/konflux-ci/yq:latest@sha256:9b73d39c362692d0bc5787c2b5e955cd54713e6bb97195a0fb2e87a6557040ee AS yq
-FROM registry.access.redhat.com/ubi9:9.9-1795197514@sha256:6636b79fba9e5044360366f189333c30b5ce528efd92c40c68b074592b971fcd AS builder
+FROM registry.access.redhat.com/ubi9:9.9-1796114847@sha256:3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4 AS builder
 
 ARG GH_VERSION="2.58.0"
 ARG GH_SHA256SUM="84feae3d143bc360ea1004b474f124c8cfd75363a5e197d3ce63fe23d9f3a2ea"
@@ -61,7 +61,7 @@ RUN set -eu; \
     install-release-artifact "${goreleaser_location}" "${goreleaser_sha256sum}" /usr/local/bin/goreleaser goreleaser; \
     install-release-artifact "${prek_location}" "${prek_sha256sum}" /usr/local/bin/prek "prek-${prek_triple}/prek"
 
-FROM registry.access.redhat.com/ubi9:9.9-1795197514@sha256:6636b79fba9e5044360366f189333c30b5ce528efd92c40c68b074592b971fcd
+FROM registry.access.redhat.com/ubi9:9.9-1796114847@sha256:3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
 
 ARG VERSION=""
 LABEL version="${VERSION}"
