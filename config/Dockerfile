@@ -1,4 +1,4 @@
-FROM quay.io/konflux-ci/yq:latest@sha256:9b73d39c362692d0bc5787c2b5e955cd54713e6bb97195a0fb2e87a6557040ee AS yq
+FROM quay.io/konflux-ci/yq:latest@sha256:f8baaa8588eab4b0af325fa8ab0dd7de3558f6355b12d47b5a938178607339f8 AS yq
 FROM registry.access.redhat.com/ubi9:9.9-1797496107@sha256:35c93b76060e80aa3c44d2581b35e8d8bc1273e49af5fcb26de3ddf0c8d2c61c AS builder
 
 ARG GH_VERSION="2.58.0"
